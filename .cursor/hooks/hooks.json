@@ -1,0 +1,15 @@
+{
+  "hooks": [
+    {
+      "name": "pre-commit-lint",
+      "trigger": "pre-commit",
+      "command": "bash .cursor/hooks/pre-commit-lint.sh"
+    },
+    {
+      "name": "post-schema-change",
+      "trigger": "post-file-change",
+      "match": "apps/api/prisma/schema.prisma",
+      "command": "bash .cursor/hooks/post-schema-change.sh"
+    }
+  ]
+}
